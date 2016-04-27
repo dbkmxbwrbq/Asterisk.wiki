@@ -1,4 +1,4 @@
 MixMonitor(${UNIQUEID}.wav,b,lame -h -b 192 ${monitor_dir}/${UNIQUEID}.wav ${monitor_dir}/monitor/${UNIQUEID}.mp3 && rm -f ${monitor_dir}/${UNIQUEID}.wav)
 
-[general]
+[global]
 monitor_dir= path to monitor directory/ Default: /var/spool/asterisk/monitor/
