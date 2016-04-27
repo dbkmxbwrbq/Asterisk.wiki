@@ -17,5 +17,5 @@ chown -R asterisk:asterisk /var/spool/asterisk
 chown -R asterisk:asterisk /usr/lib/asterisk
 chown -R asterisk:asterisk /etc/asterisk
 nano /etc/default/asterisk
-uncoment user&group sterisk
+#uncoment user&group sterisk
 
