@@ -1,4 +1,4 @@
-# Debian 8.x, Asterisk 13.7+, include PJPSIP
+#Debian 8.x, Asterisk 13.7+, include PJPSIP
 apt-get install git-core subversion libjansson-dev sqlite autoconf automake libtool libxml2-dev libncurses5-dev libsrtp0-dev libsox-fmt-mp3 sox lame libsox-fmt-mp3
 cd /usr/src/
 wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-13-current.tar.gz
